@@ -58,13 +58,24 @@ class ModelMLM(StrictModel):
 
     architecture: StrictStr = Field(min_length=1)
     description: StrictStr = Field(min_length=1)
-    output_size: StrictInt = Field(gt=0)
+    output_size: StrictInt | None = Field(default=None, gt=0)
     pretrained: StrictBool
     pretrained_source: StrictStr | None = None
     publication: StrictStr | None = None
-    input_adapter: Literal["passthrough", "torchgeo-checkpoint", "dofa", "terramind"] = (
-        "passthrough"
-    )
+    preprocessing: StrictStr | None = None
+    native_preprocessing: StrictStr | None = None
+    weights_url: StrictStr | None = None
+    weights_type: Literal["torch.save", "safetensors"] = "torch.save"
+    input_adapter: Literal[
+        "passthrough",
+        "torchgeo-checkpoint",
+        "dofa",
+        "terramind",
+        "image-stats",
+        "handcrafted",
+        "thor",
+        "ramen",
+    ] = "passthrough"
 
 
 class ModelPreset(PresetDefaults):

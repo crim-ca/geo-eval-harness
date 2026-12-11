@@ -4,7 +4,7 @@ Changelog
 Unreleased
 ----------
 
-* Selected RCF, timm, TorchGeo, and TerraMind presets include STAC MLM annotations. The optional ``mlm`` extra resolves dataset-specific model Items and provides a demonstration of metadata embedded in a PyTorch export archive, related to `#1076 <https://github.com/torchgeo/geo-eval-harness/issues/1076>`__.
+* Packaged encoder presets include STAC MLM annotations with source-backed provenance and embedding dimensions. The optional ``mlm`` extra resolves dataset-specific model Items and demonstrates metadata embedded in a PyTorch export archive, related to `#1076 <https://github.com/torchgeo/geo-eval-harness/issues/1076>`__.
 
 * The ranking explorer, the results explorer, and the workflow that regenerated them are removed. Model rankings are published on the `SatML leaderboard <https://research.taylorgeospatial.org/satml-leaderboard/>`__.
 
